@@ -1,0 +1,242 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    font-family: Rubik,sans-serif;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+   
+}
+
+div.booking-part {
+    max-width: 450px;
+}
+
+div.outer-chat-container {
+    background-color: hsl(0, 100%, 100%);
+    border: 2px solid hsl(270, 20%, 96%);
+    padding: 10px;
+    border-radius: 40px;
+}
+
+div.chat-app-container {
+    width: 350px;
+    background-color: hsl(270, 20%, 96%);
+    border-radius: 30px;
+    border: 2px solid hsl(206, 6%, 79%);
+    padding-bottom: 10px;
+}
+
+
+article.profile-section {
+    background: linear-gradient(
+    to right,
+    hsl(264, 100%, 61%),
+    hsl(293, 100%, 63%)
+);
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding: 20px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    height: 80px;
+}
+
+div.white-profile-cover {
+   background-color: hsl(0, 100%, 100%); 
+   width: 200px;
+   position: absolute;
+   left: 340px;
+   border-bottom-left-radius: 15px;
+   border-bottom-right-radius: 15px;
+   text-align: center;
+   color: hsl(0, 100%, 100%);
+   z-index: 1;
+}
+
+div.left-contents {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+    color:  hsl(0, 100%, 100%);
+}
+
+div.profile {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+div.name-and-about {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    flex-direction: column;
+    line-height: 0.3;
+    margin-top: -15px;
+}
+
+img.avatar {
+    object-fit: cover;
+    height: 40px;
+    width: 40px;
+    border: 2px solid hsl(0, 100%, 100%);
+    border-radius: 50%;
+    margin-bottom: -10px;
+}
+
+i {
+    font-size: 13px;
+}
+
+div.right-side-chat {
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+div.dogs-photo {
+    display: flex;
+    gap: 10px;
+    width: 180px;
+}
+
+p.left-placeholder {
+    background-color: hsla(210, 10%, 92%, 0.945);
+    color: hsl(276, 55%, 52%);
+    border-radius: 15px;
+    max-width: 230px;
+    margin: 10px;
+    padding: 5px 10px;
+    font-size: 14px;
+    border-bottom-left-radius: 2px;
+    font-weight: 400;
+}
+
+img.dog {
+    height: 50px;
+    width: 50px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+p.right-placeholder {
+    background-color: hsl(0, 100%, 100%);
+    color: hsl(270, 7%, 64%);
+    padding: 7px 10px;
+    border-radius: 15px;
+    max-width: 190px;
+    border-bottom-right-radius: 2px;
+    margin: 5px;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+div.round {
+    border: 1px solid hsl(289, 100%, 72%);
+    border-radius: 50%;
+    height: 15px;
+    width: 15px;
+}
+
+div.walk {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+}
+
+div.walk-cost {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 200px;
+    background: linear-gradient(to right, hsl(264, 100%, 61%), hsl(293, 100%, 63%)) ;
+    padding: 1px 10px;
+    margin: 10px;
+    border-radius: 15px;
+    border-bottom-left-radius: 4px;
+    color:  hsl(0, 100%, 100%);
+}
+
+div.type-a-message {
+    color: hsl(206, 6%, 79%);
+    font-size: 14px;
+}
+
+div.center-placeholder {
+    height: 50px;
+   background-color: hsl(0, 100%, 100%); 
+   padding: 10px 10px;
+   border-radius: 20px;
+   margin-bottom: 10px;
+   width: 300px;
+   text-align: center;
+   margin: 0 auto;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+i.fa-chevron-right {
+    color: hsl(0, 100%, 100%);
+   background-color: hsl(271, 36%, 24%);
+   border-radius: 50%;
+   padding: 5px 6px;
+   font-size: 10px;
+   cursor: pointer;
+}
+
+div.booking-part>p {
+    color: hsl(210, 2%, 63%);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+div.blue-background {
+    background-color: hsl(264, 100%, 61%);
+    height: 500px;
+    width: 250px;
+    border-bottom-left-radius: 120px;
+    border-bottom-right-radius: 120px;
+    position: absolute;
+    top: 0;
+    left: -20px;
+    z-index: -1;
+}
+
+div.grey-background {
+    background-color:  hsla(206, 7%, 79%, 0.137);
+    height: 450px;
+    width: 300px;
+    border-top-left-radius: 150px;
+    border-top-right-radius: 150px;
+    position: absolute;
+    bottom: -40px;
+    right: -40px;
+    z-index: -1;
+}
+
+@media(max-width:320px) {
+    body{
+        font-size: 16px;
+    }
+}
+
+@media(max-width:1440px) {
+    body {
+        font-size: 18px;
+    }
+}
